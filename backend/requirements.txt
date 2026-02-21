@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydicom
+opencv-python
+numpy
+matplotlib
+pillow
+python-multipart
+torch
+torchvision
+torchaudio
+shap
+grad-cam
+scikit-learn
+timm
+google-genai

@@ -1,0 +1,39 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.pth
+
+#Build folders
+dist/
+frontend/dist/
+
+# Colab / Drive
+/content/
+drive/
+*.ipynb_checkpoints
+
+# Models & datasets
+models/
+data/
+datasets/
+*.csv
+*.h5
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
+env/
+
+uploads/

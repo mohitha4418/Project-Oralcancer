@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #f1f5f9;
+    /* Light text for dark mode */
+    background-color: #020617;
+    /* Very Dark Slate/Black */
+}
+
+body {
+    /* Dark Medical Background */
+    background:
+        radial-gradient(at 0% 0%, rgba(30, 64, 175, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(79, 70, 229, 0.15) 0px, transparent 50%),
+        linear-gradient(to bottom, #020617, #0f172a);
+    min-height: 100vh;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.025em;
+    color: #f8fafc;
+}
+
+/* Glass/Medical Card (Dark Mode) */
+.medical-card {
+    background: rgba(15, 23, 42, 0.6);
+    /* Dark Slate Glass */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.5),
+        0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.medical-card:hover {
+    background: rgba(30, 41, 59, 0.7);
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.6),
+        0 4px 6px -2px rgba(0, 0, 0, 0.3);
+    border-color: rgba(96, 165, 250, 0.3);
+    /* Slight blue glows */
+    transform: translateY(-1px);
+}
+
+/* Form Elements (Dark Mode) */
+.medical-input {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 8px;
+    transition: all 0.2s;
+    font-size: 0.95rem;
+    color: #f8fafc;
+}
+
+.medical-input:focus {
+    border-color: #3b82f6;
+    background: rgba(15, 23, 42, 0.8);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+/* Placeholder Color fix */
+.medical-input::placeholder {
+    color: #64748b;
+}
+
+input[type="checkbox"] {
+    background-color: #1e293b;
+    border-color: #475569;
+}
+
+select {
+    background-color: #1e293b;
+    /* Ensure dropdown menu is dark */
+}
+
+/* Modern Gradient Button */
+.btn-medical {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-medical:hover {
+    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    box-shadow: 0 6px 12px -1px rgba(37, 99, 235, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-medical:active {
+    transform: translateY(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
