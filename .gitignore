@@ -37,3 +37,4 @@ venv/
 env/
 
 uploads/
+Dataset/*.zip
