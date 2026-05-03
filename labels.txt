@@ -1,0 +1,5 @@
+bengin  = 0
+malignant = 1
+
+Tobacco Use	Alcohol Consumption	HPV Infection	Betel Quid Use	Chronic Sun Exposure	Poor Oral Hygiene	Diet (Fruits & Vegetables Intake)	Family History of Cancer
+Oral Lesions	Unexplained Bleeding	Difficulty Swallowing	White or Red Patches in Mouth	Tumor Size (cm)

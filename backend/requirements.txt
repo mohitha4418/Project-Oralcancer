@@ -1,5 +1,6 @@
 fastapi
 uvicorn
+pandas
 pydicom
 opencv-python
 numpy
@@ -12,5 +13,8 @@ torchaudio
 shap
 grad-cam
 scikit-learn
+xgboost
 timm
 google-genai
+
+
